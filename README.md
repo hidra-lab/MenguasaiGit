@@ -10,6 +10,8 @@ Isinya berkas awal dan skrip pemeriksa untuk laboratorium setiap bab.
 | `bab03/` | Bab 3 — Alur Kerja Dasar: proyek `resep-nusantara` |
 | `bab04/` | Bab 4 — Memeriksa Perubahan dan Riwayat: `diff`, `log`, `.gitignore`, `rm`/`mv` |
 | `bab05/` | Bab 5 — Bekerja dengan GitHub: SSH key, remote, dan simulasi dua laptop |
+| `bab06/` | Bab 6 — Branching dan Merging: fast-forward, 3-way, `--no-ff`, dan konflik |
+| `bab07/` | Bab 7 — Membatalkan Perubahan: `restore`, `amend`, `reset`, `reflog`, `revert`, `stash`, `clean` |
 
 Folder bab berikutnya ditambahkan seiring penulisan buku.
 
