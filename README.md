@@ -8,6 +8,8 @@ Isinya berkas awal dan skrip pemeriksa untuk laboratorium setiap bab.
 | `bab01/` | Bab 1 — Mengenal Git dan Version Control: laboratorium "Mesin Waktu Pertama Anda" |
 | `bab02/` | Bab 2 — Instalasi dan Konfigurasi Awal: skrip pemeriksa konfigurasi |
 | `bab03/` | Bab 3 — Alur Kerja Dasar: proyek `resep-nusantara` |
+| `bab04/` | Bab 4 — Memeriksa Perubahan dan Riwayat: `diff`, `log`, `.gitignore`, `rm`/`mv` |
+| `bab05/` | Bab 5 — Bekerja dengan GitHub: SSH key, remote, dan simulasi dua laptop |
 
 Folder bab berikutnya ditambahkan seiring penulisan buku.
 
