@@ -12,6 +12,8 @@ Isinya berkas awal dan skrip pemeriksa untuk laboratorium setiap bab.
 | `bab05/` | Bab 5 — Bekerja dengan GitHub: SSH key, remote, dan simulasi dua laptop |
 | `bab06/` | Bab 6 — Branching dan Merging: fast-forward, 3-way, `--no-ff`, dan konflik |
 | `bab07/` | Bab 7 — Membatalkan Perubahan: `restore`, `amend`, `reset`, `reflog`, `revert`, `stash`, `clean` |
+| `bab08/` | Bab 8 — Kolaborasi Tim: Pull Request, fork, tiga cara merge, tag dan rilis |
+| `bab09/` | Bab 9 — Menulis Ulang dan Menelusuri Riwayat: `rebase`, `cherry-pick`, `reflog`, `bisect`, `blame` |
 
 Folder bab berikutnya ditambahkan seiring penulisan buku.
 
