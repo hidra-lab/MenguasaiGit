@@ -6,6 +6,8 @@ Isinya berkas awal dan skrip pemeriksa untuk laboratorium setiap bab.
 | Folder | Isi |
 |---|---|
 | `bab01/` | Bab 1 — Mengenal Git dan Version Control: laboratorium "Mesin Waktu Pertama Anda" |
+| `bab02/` | Bab 2 — Instalasi dan Konfigurasi Awal: skrip pemeriksa konfigurasi |
+| `bab03/` | Bab 3 — Alur Kerja Dasar: proyek `resep-nusantara` |
 
 Folder bab berikutnya ditambahkan seiring penulisan buku.
 
