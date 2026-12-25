@@ -1,0 +1,30 @@
+# Menguasai Git Itu Mudah — Repositori Latihan
+
+Repositori pendamping buku **Menguasai Git Itu Mudah: Buku Saku untuk Pemula hingga Mahir** karya Hidra Amnur.
+Isinya berkas awal dan skrip pemeriksa untuk laboratorium setiap bab.
+
+| Folder | Isi |
+|---|---|
+| `bab01/` | Bab 1 — Mengenal Git dan Version Control: laboratorium "Mesin Waktu Pertama Anda" |
+
+Folder bab berikutnya ditambahkan seiring penulisan buku.
+
+## Cara memakai
+
+1. Pasang Git 2.28 atau lebih baru (buku diuji dengan Git 2.98.0).
+2. Ikuti laboratorium di buku dengan mengetik sendiri setiap perintah.
+3. Setelah selesai, jalankan skrip pemeriksa bab itu untuk membandingkan hasil, misalnya:
+
+```bash
+bash bab01/lab01.sh
+```
+
+Skrip bekerja di folder sementara dan tidak mengubah repositori Anda. Di Windows, jalankan dari **Git Bash**.
+
+## Berlatih Pull Request
+
+Di Bab 8 Anda akan mem-*fork* repositori ini, menambahkan satu berkas di folder `pembaca/`, lalu membuka Pull Request.
+
+## Lisensi
+
+Kode dan skrip: MIT. Lihat `LICENSE`.
