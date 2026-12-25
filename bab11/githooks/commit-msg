@@ -1,0 +1,7 @@
+#!/bin/sh
+# Wajibkan format Conventional Commits pada baris pertama pesan.
+pola='^(feat|fix|docs|style|refactor|test|chore)(\([a-z0-9-]+\))?!?: .+'
+if ! head -1 "$1" | grep -Eq "$pola"; then
+  echo "commit-msg: pesan harus berformat Conventional Commits, misalnya \"feat(resep): tambah resep soto\"."
+  exit 1
+fi

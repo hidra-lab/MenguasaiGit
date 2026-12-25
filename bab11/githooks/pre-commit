@@ -1,0 +1,7 @@
+#!/bin/sh
+# Tolak commit bila perubahan yang di-stage menambahkan kata TODO
+# (folder .githooks dikecualikan karena berkas ini sendiri memuat kata tersebut).
+if git diff --cached -U0 -- . ':!.githooks' | grep -q "^+.*TODO"; then
+  echo "pre-commit: masih ada TODO di perubahan yang di-stage. Selesaikan dulu."
+  exit 1
+fi

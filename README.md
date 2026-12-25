@@ -14,8 +14,10 @@ Isinya berkas awal dan skrip pemeriksa untuk laboratorium setiap bab.
 | `bab07/` | Bab 7 — Membatalkan Perubahan: `restore`, `amend`, `reset`, `reflog`, `revert`, `stash`, `clean` |
 | `bab08/` | Bab 8 — Kolaborasi Tim: Pull Request, fork, tiga cara merge, tag dan rilis |
 | `bab09/` | Bab 9 — Menulis Ulang dan Menelusuri Riwayat: `rebase`, `cherry-pick`, `reflog`, `bisect`, `blame` |
+| `bab10/` | Bab 10 — Internal Git: objek, referensi, packfile, SHA-256 |
+| `bab11/` | Bab 11 — Fitur Lanjutan: hooks, submodule, worktree, partial clone, LFS, signing, alias |
+| `bab12/` | Bab 12 — Troubleshooting: Klinik Git (reproduksi 25 kasus) |
 
-Folder bab berikutnya ditambahkan seiring penulisan buku.
 
 ## Cara memakai
 
