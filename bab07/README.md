@@ -60,7 +60,7 @@ git revert --no-edit ad94e06
 git push
 
 # 9. versi lama satu berkas
-git restore --source=HEAD~20 README.md   # atau hash commit pertama
+git restore --source=$(git rev-list --max-parents=0 HEAD) README.md   # versi di commit pertama
 git restore README.md
 
 # 10. stash
